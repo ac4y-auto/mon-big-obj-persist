@@ -2,7 +2,9 @@
   channel = "stable-25.05";
 
   packages = [
+    pkgs.git
     pkgs.nodejs_24
+    pkgs.github-cli
   ];
 
   services.mongodb = {
@@ -17,19 +19,3 @@
     workspace = {
       onCreate = {
         npm-install = "npm install";
-        default.openFiles = [
-          "index.js"
-          "README.md"
-        ];
-      };
-      onStart = {
-        start-database = "mongod --port 27017 --fork --logpath ./.idx/database.log --dbpath ./.idx/.data";
-      };
-    };
-
-    previews = {
-      enable = true;
-      previews = { };
-    };
-  };
-}
