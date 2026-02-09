@@ -5,6 +5,7 @@
     "main": "index.js",
     "dependencies": {
         "@faker-js/faker": "10.1.0",
-        "mongodb": "^6.9.0"
+        "mongodb": "^6.9.0",
+        "mongoose": "^9.1.6"
     }
 }
